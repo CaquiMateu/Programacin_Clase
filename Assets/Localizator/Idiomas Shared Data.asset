@@ -1,0 +1,116 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5b11a58205ec3474ca216360e9fa74a8, type: 3}
+  m_Name: Idiomas Shared Data
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.SharedTableData
+  m_TableCollectionName: Idiomas
+  m_TableCollectionNameGuidString: ff0db90b3cef243499d8cb2d80246749
+  m_Entries:
+  - m_Id: 1025143033856
+    m_Key: Jugar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2798322798592
+    m_Key: "Cr\xE9ditos"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2924122558464
+    m_Key: Opciones
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3186946035712
+    m_Key: Salir
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3321578999808
+    m_Key: NuevoJuego
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3457763856384
+    m_Key: CargarPartida
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3766846312448
+    m_Key: Juego (Opciones)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4047030013952
+    m_Key: Juego (Opciones) 2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4218107285504
+    m_Key: Controles (Opciones)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5587908251648
+    m_Key: Sonido (Opciones)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5739465232384
+    m_Key: Imagen (Opciones)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5960312115200
+    m_Key: Sensibilidad (Juego)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6148388900864
+    m_Key: "Sensibilidad de Rat\xF3n (Juego)"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 19564390338560
+    m_Key: Tipo De Controles (Controles)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 20114313924608
+    m_Key: "Configuraci\xF3n Controles (Controles)"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 20387514109952
+    m_Key: Invertir Eje Y (Controles)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 20678359732224
+    m_Key: Sonido General (Sonido)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 21002306801664
+    m_Key: "Volumen de la M\xFAsica (Sonido)"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 21288513523712
+    m_Key: Volumen FBX (Sonido)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 21944402006016
+    m_Key: "T\xEDtulo De Cr\xE9ditos"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 23637244071936
+    m_Key: "S\xED (Salir)"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 25324734205952
+    m_Key: "Est\xE1s seguro??"
+    m_Metadata:
+      m_Items: []
+  m_Metadata:
+    m_Items: []
+  m_KeyGenerator:
+    rid: 1746421605742936361
+  references:
+    version: 2
+    RefIds:
+    - rid: 1746421605742936361
+      type: {class: DistributedUIDGenerator, ns: UnityEngine.Localization.Tables, asm: Unity.Localization}
+      data:
+        m_CustomEpoch: 1796837846156

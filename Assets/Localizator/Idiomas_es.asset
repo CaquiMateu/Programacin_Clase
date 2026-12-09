@@ -1,0 +1,111 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: Idiomas_es
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.StringTable
+  m_LocaleId:
+    m_Code: es
+  m_SharedData: {fileID: 11400000, guid: ff0db90b3cef243499d8cb2d80246749, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 1025143033856
+    m_Localized: Jugar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2798322798592
+    m_Localized: "Cr\xE9ditos"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2924122558464
+    m_Localized: Opciones
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3186946035712
+    m_Localized: Salir
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3321578999808
+    m_Localized: Nuevo Juego
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3457763856384
+    m_Localized: Cargar Partida
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3766846312448
+    m_Localized: Juego
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4047030013952
+    m_Localized: Juego
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4218107285504
+    m_Localized: Controles
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5587908251648
+    m_Localized: Sonido
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5739465232384
+    m_Localized: Video
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5960312115200
+    m_Localized: Sensibilidad
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6148388900864
+    m_Localized: "Sensibilidad de Rat\xF3n"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 19564390338560
+    m_Localized: Tipo De Controles
+    m_Metadata:
+      m_Items: []
+  - m_Id: 20114313924608
+    m_Localized: Configurar Controles
+    m_Metadata:
+      m_Items: []
+  - m_Id: 20387514109952
+    m_Localized: Invertir Eje Y
+    m_Metadata:
+      m_Items: []
+  - m_Id: 20678359732224
+    m_Localized: '    Volumen General'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 21002306801664
+    m_Localized: "    Volumen M\xFAsica"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 21288513523712
+    m_Localized: '     Volumen FBX'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 21944402006016
+    m_Localized: 'Gracias a:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 23637244071936
+    m_Localized: "S\xED"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 25324734205952
+    m_Localized: "\xBFEst\xE1s Seguro?"
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []
