@@ -106,6 +106,18 @@ MonoBehaviour:
     m_Localized: "\xBFEst\xE1s Seguro?"
     m_Metadata:
       m_Items: []
+  - m_Id: 1694430741331968
+    m_Localized: "1\xBA Cap."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1694759201472512
+    m_Localized: "2\xBA Cap"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1694901774254080
+    m_Localized: "3\xBA Cap."
+    m_Metadata:
+      m_Items: []
   references:
     version: 2
     RefIds: []
